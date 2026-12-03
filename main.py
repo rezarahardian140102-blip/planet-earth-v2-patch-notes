@@ -3,7 +3,7 @@
 from pathlib import Path
 
 
-ENTRY = "Fixed: Mosquito bites now include an unsubscribe link. It itches too."
+ENTRY = "Fixed: Mosquito bites now include an unsubscribe link. The itch is sold separately."
 
 
 def main() -> None:
